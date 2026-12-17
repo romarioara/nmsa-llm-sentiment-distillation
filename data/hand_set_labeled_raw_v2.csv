@@ -1,0 +1,301 @@
+headline_id,Stock_symbol,company,Article_title,about_company,check_note,sentiment,price_move
+13247,CAT,Caterpillar,"Credit Suisse Maintains Outperform on Caterpillar, Inc., Lowers PT to $110.00",1,,positive,1.0
+77619,SBUX,Starbucks,Starbucks links with Amazon Go for first cashier-less cafe,1,,neutral,0.0
+49537,KR,Kroger,Kroger: Multichannel Revenue Success,1,,positive,1.0
+77030,PEP,PepsiCo,Interesting PEP Put And Call Options For March 2022,0,,,
+995,MDT,Medtronic,Medtronic Due for FDA Meeting on July 27; JP Morgan,1,,neutral,0.0
+77795,WDC,Western Digital,Western Digital To Participate In Nasdaq Investor Conference At 12:30 PM ET,1,,neutral,0.0
+70,DISH,Dish Network,DISH Network Corp. (NASDAQ:DISH) Climbs after announcing Results,1,,positive,1.0
+4,SIRI,Sirius XM,"Stock Watch: SIRI, ACTC.PK, BMSN.OB, CSUH.OB, CRYP",0,,,
+72032,INTC,Intel,"EARNINGS-Intel says new chip technology is six months behind, shares drop 6%",1,,negative,1.0
+11922,FDX,FedEx,"Deutsche Bank Maintains Buy on FedEx Corporation, Raises PT to $125.00",1,,neutral,0.0
+87561,GME,GameStop,GameStop (GME) Q1 2023 Earnings: What to Expect,1,,neutral,0.0
+25607,BIDU,Baidu,"Summit Research's Guo Cuts Target on Baidu by ~20% to $205, Cites 'Deteriorating Risk/Reward Profile' Amid Double Down on O2O; Buy Rating Maintained",1,,neutral,1.0
+1129,NTAP,NetApp,NetApp Reports Earnigns; Shares Fall (NTAP),1,,negative,1.0
+78039,ADBE,Adobe,ADBE Makes Notable Cross Below Critical Moving Average,1,,negative,0.0
+16318,NVDA,Nvidia,"Is NVIDIA's Tegra K1 On Par With PlayStation 4, Xbox One?",1,,neutral,0.0
+13422,TJX,TJX Companies,"Cowen &amp; Company Initiates Coverage on TJX Companies, Inc. (The) at Outperform",1,,positive,0.0
+14544,GME,GameStop,GameStop to Sell New Google Nexus 7 Tablets,1,,neutral,0.0
+31176,BIIB,Biogen,Biogen Explores Sale Of Hemophilia Assets -Reuters,1,,neutral,0.0
+36396,BIIB,Biogen,"Biogen Is A Frustrating Case, And Piper Jaffray Hopes It Doesn't Regret Upgrade",1,,neutral,0.0
+13792,MRK,Merck,FDA Panel Votes 8-7 Merck's Suvorexant Unsafe in Higher Doses,1,,neutral,0.0
+515,TXN,Texas Instruments,Make Texas-Size Profits in TXN,1,,positive,0.0
+114,NOK,Nokia,Nokia Corporation (ADR) (NYSE: NOK) Expects Global Handset Sales To Increase,1,,positive,0.0
+43526,SBUX,Starbucks,"Starbucks Earnings Preview: Comps Matter, but These 3 Things Deserve Attention Too",1,,neutral,0.0
+39745,FDX,FedEx,Loop Questions Why FedEx Shares 'Always Seem So Cheap',1,,neutral,0.0
+63365,FDX,FedEx,"Wells Fargo Bullish On FedEx, UPS",1,,positive,0.0
+14695,DISH,Dish Network,UPDATE from DISH Call: Ergen Says Right Now Co. is Interested in Lightsquared,1,,neutral,0.0
+64638,KR,Kroger,Q3 Earnings Preview For Kroger,1,,neutral,0.0
+51765,EBAY,eBay,Hearing TheDeal Reporting Carl Icahn Is Targeting eBay,1,,neutral,0.0
+79684,TXN,Texas Instruments,"Notable Thursday Option Activity: MDB, TXN, AOSL",0,,,
+89866,SBUX,Starbucks,Anti-union Starbucks worker challenges structure of US labor board,1,,negative,0.0
+23725,BIDU,Baidu,Credit Suisse Reviews Baidu's Earnings,1,,neutral,0.0
+57832,INTC,Intel,Intel Earnings Are Not What They Seem To Be,1,,neutral,0.0
+82689,TSLA,Tesla,"EXCLUSIVE-Tesla output forecast shows jump in Q4, growth through 2023 -sources",1,,positive,0.0
+39166,ULTA,Ulta Beauty,"Ulta Salon, Cosmetics & Fragrance's (ULTA) CEO Mary Dillon on Q4 2016 Results - Earnings Call Transcript",1,,neutral,0.0
+37864,GRPN,Groupon,The Real Story Behind Groupon's Cash,1,,neutral,0.0
+40540,MU,Micron Technology,"5 Things You Didn't Know About Micron Technology, Inc.",1,,neutral,0.0
+75944,CRM,Salesforce,September 3rd Options Now Available For Salesforce.com,1,,neutral,0.0
+85640,FDX,FedEx,"FedEx Raises Outlook, Shares Jump: ETFs to Tap the Strength",1,,positive,1.0
+8156,ADBE,Adobe,Adobe Boosts Board to 12 from 9; Names Three New Board Members,1,,neutral,0.0
+17417,WFC,Wells Fargo,"Wells Fargo Names John Shrewsberry as New CFO, Tim Sloan to Head Wholesale BAnking Group, Dave Hoyt Will Retire at End of June",1,,neutral,0.0
+30454,PBR,Petrobras,8 Things to Know About Brazil’s Petroleo Brasileiro SA Petrobras (ADR) Scandal,1,,neutral,0.0
+7429,FCX,Freeport-McMoRan,"Hearing Freeport-McMoRan Restarting Grasburg Mining Operations, Timing Uncertain",1,,neutral,0.0
+5703,DISH,Dish Network,Dish Network Won't Get Reception on T-Mobile Deal Remains,1,,neutral,0.0
+47,FCX,Freeport-McMoRan,"Freeport McMoran (FCX) Beats Estimates Handily, Reinstates Annual Dividend",1,,positive,0.0
+88896,DIS,Walt Disney,Get Ready for a Rebound in Disney (DIS) Stock,1,,positive,0.0
+74454,GME,GameStop,GameStop spikes as investors eye cryptic tweet by shareholder,1,,positive,1.0
+24463,DISH,Dish Network,"Citigroup Maintains Buy on DISH Network, Maintains $94.00 PT",1,,positive,1.0
+19745,TXN,Texas Instruments,Texas Instruments' Long-Term Prospects are Strong,1,,positive,0.0
+8110,KSS,Kohl's,"Kohl’s Q1 Earnings Beat, but Q2 Forecast Falls Well Short (KSS)",1,,negative,0.0
+41664,BIDU,Baidu,An In-Depth Look At Baidu's (BIDU) Artificial Intelligence Aspirations,1,,neutral,0.0
+70410,KSS,Kohl's,"Deutsche Bank Maintains Hold on Kohl's, Lowers Price Target to $26",1,,neutral,1.0
+80718,TSLA,Tesla,Tesla vs. the S&P 500: Which Is the Better First Investment?,1,,neutral,0.0
+26772,MU,Micron Technology,Micron Technology Stymied At Monday's High Following Wells Fargo Upgrade,1,,positive,1.0
+65456,TSLA,Tesla,"Tesla shares are trading lower after Cowen & Co maintained an underperform rating despite raising the price target from $190 to $210. The firm noted 'We believe Tesla will deliver ~356k vehicles for the year, just slightly missing the low end of the 360-400k delivery guide for the year.'",1,,negative,1.0
+37377,ORCL,Oracle,"Oracle to Charge Commercial Users of Java, Conducts Audits",1,,neutral,0.0
+98,PBR,Petrobras,"George Soros Reveals Stake in Ford (F), Adds to Walmart (WMT), Cuts Position in Petrobras (PBR)",1,,neutral,0.0
+32068,PBR,Petrobras,Petrobras plans new bond sale to cover expiring debt,1,,positive,0.0
+49719,EBAY,eBay,eBay (EBAY) Q2 2018 Earnings Conference Call Transcript,1,,neutral,0.0
+73011,EBAY,eBay,EBay Q3 20 Earnings Conference Call At 5:00 PM ET,1,,neutral,0.0
+50117,MU,Micron Technology,"Watching Micron, Intel Shares As, On Apple's Q3 Earnings Conference Call, CFO Maestri Says Co. Is 'Starting To See Improvement' In NAND Pricing",0,,,
+6378,GILD,Gilead Sciences,Gilead Sciences up 10% Despite Lower Than Expected Q4 Profit,1,,positive,1.0
+39439,FCX,Freeport-McMoRan,Watch Freeport-McMoRan And Teck After Deutsche Bank Analysis,1,,neutral,0.0
+59358,FDX,FedEx,A Top Technical Analyst's Take On FedEx And A New Trade Deal,1,,neutral,0.0
+4204,NOK,Nokia,"Nokia to Ditch Low-End Phones, Goes All In on Windows",1,,neutral,0.0
+74732,GME,GameStop,GameStop Nine-weeks Global Sales Up 11%; Plans To Sell Up To 3.5 Mln Shares,1,,positive,1.0
+1455,FCX,Freeport-McMoRan,Freeport-McMoran Trading Near Important Levels (FCX),1,,positive,0.0
+44646,GILD,Gilead Sciences,"Galapagos Shares Briefly Spike Higher, Turn Positive As Traders Circulate Report Gilead Could Be Interested In Co.",1,,positive,0.0
+33544,SBUX,Starbucks,"Starbucks Corporation (SBUX): Hit or Miss, SBUX Stock Is a Buy",1,,positive,0.0
+27378,SIRI,Sirius XM,"SIRIUS XM Q3 Earnings in Line, Revenues Beat; View Raised",1,,neutral,0.0
+29715,EA,Electronic Arts,Option Alert: EA Feb16 54.0 Puts Sweep: 1096 @ ASK $0.54: 4282 traded vs 38 OI: $58.11 Ref,0,,,
+19956,EBAY,eBay,"eBay, Inc. Earnings Tell a Story of 2 Companies",1,,neutral,0.0
+64115,FDX,FedEx,NYT: FedEx A Case Study In The Shortcomings Of Trump's Corporate Tax Cuts,1,,neutral,0.0
+68423,TSLA,Tesla,"Tesla shares are trading higher. US President Trump on Sunday said auto companies, including Tesla are being given the go ahead to make ventilators. Strength also potentially related to Monday morning Fed actions, which boosted stocks. UPDATE: Shares have reversed are are now trading lower.",1,,negative,1.0
+4700,FSLR,First Solar,First Solar Sells 550-Megawatt Desert Sunlight Solar Farm,1,,positive,0.0
+40,DPZ,Domino's Pizza,Domino's Pizza Inc (DPZ) Reports higher-than-expected Quarterly Profit,1,,positive,0.0
+30932,SBUX,Starbucks,Why Starbucks Wants You to Load Up Its Prepaid Visa Debit Card,1,,neutral,0.0
+86390,GME,GameStop,Unusual Call Option Trade in Gamestop Corporation - (GME) Worth $100.05K,1,,neutral,0.0
+41486,VMW,VMware,Are Amazon (AMZN) and VMware (VMW) Coming Together Again?,1,,neutral,0.0
+29284,WDC,Western Digital,JP Morgan Expects WDC FY 2016 EPS To Benefit 5% Following Closing Of Japan Manufacturing Plant,1,,positive,0.0
+73103,MRK,Merck,Merck Makes a $2.8 Billion Bet on an Experimental New Cancer Drug,1,,neutral,0.0
+17669,VMW,VMware,"Vmware, Inc. Reports Q1 EPS of $0.80 vs $0.79 Est; Revenue of $1.36B vs $1.35B Est",1,,neutral,0.0
+615,SIRI,Sirius XM,Sirius XM Radio To Release Android OS Based Applications with Free 7 Day Trial,1,,neutral,0.0
+79542,QCOM,Qualcomm,Here's Why Qualcomm Stock's 2.5x Rise Since 2018 Does Not Come As A Surprise,1,,positive,1.0
+19716,EBAY,eBay,"Moody's Affirms Ratings on eBay, Places on Review for Downgrade",1,,neutral,0.0
+36371,GRPN,Groupon,"Groupon Is A Buy, But At Lower Levels",1,,neutral,0.0
+1222,PBR,Petrobras,"Sector Update: Energy Up, Petrobras Launches $64B Share Offer",1,,neutral,0.0
+468,FDX,FedEx,"Euro Collapses, Dollar Jumps, Markets Sleep. (NYSE:UUP), (NYSE:FXE), (NYSE:NKE), (NYSE:FDX)",0,,,
+51087,BABA,Alibaba,Jack Ma’s Departure Is Bad News for Alibaba Stock,1,,negative,0.0
+27083,VMW,VMware,Investors Struggle To Grasp 'Stupid' Deal For VMware,1,,negative,0.0
+9932,GRPN,Groupon,"Groupon Falls to New Low, $4.27",1,,negative,1.0
+82631,TXN,Texas Instruments,Here's Why You Can Buy and Hold Texas Instruments Forever,1,,neutral,0.0
+69417,MRK,Merck,Cue Biopharma Announces Clinical Trial Collaboration Agreement With Merck To Evaluate CUE-101 In Combination With KEYTRUDA As First-line Treatment For HPV+ Recurrent/Metastatic Head And Neck Cancer,1,,neutral,0.0
+52890,PCG,PG&E,Barron's Says 'PG&E Was Thursday's Biggest Loser. It Might Be Friday's Biggest Winner',1,,neutral,0.0
+6853,TJX,TJX Companies,The TJX Companies Reports 9% February 2012 Comp Store Sales Increase,1,,positive,0.0
+147,MRK,Merck,Peak Sales Of MRK’s Isentress May Touch $2 Billion,1,,positive,0.0
+65718,MU,Micron Technology,Why Micron Stock Is a Safe Bet,1,,positive,0.0
+24323,GME,GameStop,GameStop (GME) gains as Q1 earnings surprise,1,,positive,0.0
+10,NOK,Nokia,Nokia (NOK) Introduced Nokia Money,1,,neutral,0.0
+15200,ULTA,Ulta Beauty,"UPDATE: Jefferies Downgrades Ulta Salon on Strong Fundamentals, EPS Upside",1,,neutral,0.0
+86909,DIS,Walt Disney,Is Disney Stock an Absolute Bargain Right Now? This Valuation Method Says Yes,1,,positive,0.0
+23055,KO,Coca-Cola,Coca-Cola Shares Correcting On Long-Term Chart: A Technical Breakdown,1,,negative,0.0
+1843,SIRI,Sirius XM,SIRIUS XM Remains Neutral - Analyst Blog,1,,neutral,0.0
+89087,NVDA,Nvidia,Should You Buy or Sell Nvidia Stock Ahead of This Week's Earnings?,1,,neutral,0.0
+17695,QCOM,Qualcomm,QUALCOMM Incorporated Reports Q2 EPS of $1.31 vs $1.22 Est; Revenue of $6.40B vs $6.48B Est,1,,positive,1.0
+28796,MU,Micron Technology,"Following a Dismal 2015, What's Next for Micron Technology Inc. Investors?",1,,neutral,0.0
+80650,AMD,AMD,Advanced Micro Devices (AMD) Stock Moves -0.63%: What You Should Know,1,,negative,1.0
+47102,INTC,Intel,3 Things You Need to Know About Intel Corp.'s Cascade Lake,1,,neutral,0.0
+59541,SBUX,Starbucks,"Notable Wednesday Option Activity: K, SYMC, SBUX",0,,,
+10726,EBAY,eBay,eBay Reports Q3 EPS $0.55 vs $0.55 Est; Revenues $3.4B vs $3.40B Est,1,,neutral,0.0
+42885,OXY,Occidental Petroleum,"Occidental Petroleum Offers Update Following Hurricane Harvey: Sees Chemicals Unit Pre-Tax Income Reduction ~$60M, Midstream Pre-Tax Income Reduction ~$10M, Permian Resources Daily Production Reduced By ~1K BOE/Day",1,,positive,0.0
+19554,MRK,Merck,"Dow Movers: MRK, DD",0,,,
+3001,TSN,Tyson Foods,Tyson Suffers OSHA Fines - Analyst Blog,1,,neutral,0.0
+135,ADBE,Adobe,ADBE’s F4Q09 Results To Be Ahead Of The Consensus,1,,neutral,0.0
+71526,GME,GameStop,GameStop Loses Its Proxy Fight as Activist Investor Candidates Win Board Seats,1,,negative,0.0
+141,ADBE,Adobe,Adobe Systems Inc. (ADBE) Likely To Remain Subdued In Trading,1,,negative,0.0
+13974,SIRI,Sirius XM,"SiriusXM Names Frank Flores VP of Hispanic Marketing, Sales",1,,neutral,0.0
+19516,CAT,Caterpillar,"Option Alert: Caterpillar Shares Move to High, Activity in Sep $105 Call, Currently $105.11",1,,positive,1.0
+51266,ORCL,Oracle,From Oracle Q1 Earnings Conference Call: CEO Safra Catz Says 'We Think Our Stock Is An Unbelievable Buy',1,,positive,0.0
+38220,SBUX,Starbucks,"4 Must-See, New Quotes From Starbucks Management",1,,neutral,0.0
+30,PEP,PepsiCo,"Portfolio LLC Likes WMT, PEP, XON,T, PM",0,,,
+34580,GME,GameStop,GameStop: Dont Miss Out,1,,neutral,0.0
+153,NOK,Nokia,Tim Seymour And Karen Finerman Burned By NOK,1,,neutral,0.0
+11017,MS,Morgan Stanley,Morgan Stanley Announces Co-Pres of Int'l Securities Paul Taubman to Retire,1,,neutral,0.0
+10060,WFC,Wells Fargo,"Goldman Sachs Downgrades Wells Fargo & Co from CL-Buy to Buy, Maintains PT at $37",1,,positive,0.0
+50005,CRM,Salesforce,"Thursday 7/26 Insider Buying Report: GE, CRM",1,,neutral,0.0
+18850,PEP,PepsiCo,UPDATE: Stifel Upgrades PepsiCo On Positive Risk/Reward,1,,positive,0.0
+37865,FCX,Freeport-McMoRan,"Congo drops objection to $3.8B Freeport McMoRan, Lundin sales",1,,negative,0.0
+39019,BABA,Alibaba,Alibaba to Pay $177M to Raise Stake in Paytm's Marketplace -Economic Times,1,,neutral,0.0
+20784,KR,Kroger,Kroger Company (The) Sees FY2014 EPS $3.32-3.36 vs $3.29 Est,1,,neutral,0.0
+89781,EBAY,eBay,EBay Sued By DoJ For Selling Harmful Products,1,,negative,0.0
+34115,TSN,Tyson Foods,"Daily Dividend Report: ARES, TSN, FNV, COH, NI, CY",0,,,
+87294,NVDA,Nvidia,"SPYI Captures Massive Single Day Nvidia Pop, Enhances Income",0,,,
+42861,MU,Micron Technology,Nanya Technology Sells 500K Shares of Micron Technology for $19.4M -Reuters,1,,neutral,0.0
+58728,CRM,Salesforce,Salesforce Earnings: 6 Key Takeaways,1,,neutral,0.0
+13061,BIIB,Biogen,UPDATE: Bank of America Raises PT on Biogen Idec Following Tecfidera Approval,1,,positive,0.0
+73766,DIS,Walt Disney,Disney Puts the “Magical Express” into Retirement,1,,neutral,0.0
+56,NOK,Nokia,"Apple's Legal Battle With Nokia Could Take Over A Year (AAPL, NOK)",1,,neutral,0.0
+307,BIDU,Baidu,"Sidewinder Update: Cerner (NASDAQ: CERN), Baidu (NASDAQ: BIDU)",0,,,
+88713,MRK,Merck,Merck (MRK) Q2 2023 Earnings Call Transcript,1,,neutral,0.0
+5509,BSX,Boston Scientific,UPDATE: Citi Lowers PT to $5.70 on Boston Scientific,1,,neutral,0.0
+39350,ULTA,Ulta Beauty,Mastering Option Trading in Ulta Beauty (ULTA),0,,,
+68003,GME,GameStop,Investor Group Asks Immediate Stockholder Representation On GameStop Board,1,,neutral,0.0
+85425,CRM,Salesforce,Validea Guru Fundamental Report for CRM - 3/6/2023,1,,neutral,0.0
+46603,CRM,Salesforce,3 Things Salesforce Management Wants You to Know,1,,neutral,0.0
+5214,ADBE,Adobe,Jefferies Lowers PT on Adobe Systems to $35,1,,neutral,0.0
+3847,ADBE,Adobe,"Goldman Sachs Resumes Coverage on Adobe Systems with a Sell, $32 PT",1,,neutral,0.0
+74971,INTC,Intel,Why AMD Stock Popped After Intel's Earnings Beat,1,,neutral,0.0
+3436,KO,Coca-Cola,Options Brief: The Coca-Cola Company,1,,neutral,0.0
+30560,CMG,Chipotle Mexican Grill,"Chipotle's Headline Risk Is Back And Legal Risks Remain, Maxim Warns",1,,negative,0.0
+22743,CAT,Caterpillar,Bank Of America Mixed On Caterpillar Amid Concerns Of Declining Demand For Construction Equipment,1,,neutral,0.0
+83662,ULTA,Ulta Beauty,"Ulta Beauty, Inc. Bottom Line Rises In Q3, Beats estimates",1,,positive,1.0
+17762,BIDU,Baidu,UPDATE: Deutsche Bank Says Market Underestimating Baidu's Visibility,1,,positive,0.0
+79686,TXN,Texas Instruments,Interesting TXN Put And Call Options For May 13th,1,,neutral,0.0
+50031,TSN,Tyson Foods,Tyson Is Close To Buying Nugget Maker Keystone Foods From Brazil's Marfrig Global Foods SA,1,,neutral,0.0
+48427,PCG,PG&E,PG&E -5% as report blames company for some California wildfires,1,,negative,1.0
+57682,SBUX,Starbucks,Starbucks Raises 2019 Earnings Guidance; Q2 Profit Beats Estimates,1,,positive,0.0
+82,ADBE,Adobe,Adobe Systems Inc. (ADBE) slips on plans to cut workforce,1,,neutral,0.0
+27841,QCOM,Qualcomm,Qualcomm in a Tight Spot: Faces a Series of Antitrust Cases,1,,negative,0.0
+20816,DISH,Dish Network,"CBS, DISH Announce Multi-Year Content Carriage Agreement",1,,neutral,0.0
+83763,ORCL,Oracle,January 2023 Options Now Available For Oracle,1,,neutral,0.0
+83948,MU,Micron Technology,"Micron is Latest Victim of Chip Supply Chain and Economic Slowdown, Laying Off 10% of Staff",1,,negative,0.0
+21099,CSX,CSX,Union Pacific Vs. CSX Corporation,1,,neutral,0.0
+42,TJX,TJX Companies,TJX To Top Estimates,1,,neutral,0.0
+70898,TSLA,Tesla,Tesla starts deliveries of new Model 3 Long Range RWD made-in-China car' -Electrek,1,,neutral,0.0
+91100,AMD,AMD,Why Advanced Micro Devices Stock Popped 8% This Morning,1,,neutral,1.0
+45633,MRK,Merck,Why Merck (MRK) Might Surprise This Earnings Season,1,,positive,0.0
+1720,KSS,Kohl's,Goldman Discusses Kohl's Buyback (KSS),1,,neutral,0.0
+82045,NVDA,Nvidia,Why Things Are Looking Up for Nvidia Before Earnings,1,,neutral,0.0
+87762,MRK,Merck,Is Merck Stock a Top Buy Right Now?,1,,neutral,0.0
+58099,AMD,AMD,Can AMD Stock’s Good Times Last?,1,,neutral,0.0
+21089,OXY,Occidental Petroleum,Occidental Petroleum: Time To Buy The Drop,1,,neutral,1.0
+76241,INTC,Intel,Intel tests investor support for new chip development plan,1,,neutral,0.0
+87315,EBAY,eBay,Best Dividend Stock to Buy: McDonald's vs. eBay,1,,neutral,0.0
+77332,KO,Coca-Cola,Coca-Cola: Do Potential Catalysts Justify Steep Valuation?,1,,neutral,0.0
+11690,MU,Micron Technology,Micron Technology Falls 7 Percent After Q1 Results,1,,negative,1.0
+75518,DIS,Walt Disney,Here’s Why Walt Disney Stock Can Jump Another 15%,1,,positive,1.0
+5364,TXN,Texas Instruments,"JP Morgan Reiterates Buy, $35 Target on Texas Instruments",1,,positive,0.0
+16617,VMW,VMware,"Raymond James Upgrades Vmware, Inc. to Strong Buy, Maintains $109.00 PT",1,,positive,0.0
+75863,ORCL,Oracle,Oracle unit partners with Everest to bring blockchain to banks worldwide,1,,neutral,0.0
+85905,NVDA,Nvidia,"Unusual Put Option Trade in NVIDIA (NVDA) Worth $2,492.46K",1,,neutral,0.0
+83334,MRK,Merck,Is Merck Too Dependent on Keytruda?,1,,neutral,0.0
+12742,VMW,VMware,VMWare's CMO to Step Down -TechCrunch,1,,neutral,0.0
+80143,PCG,PG&E,PG&E Corp's 4.5% Redeemable 1st Preferred Shares Cross 5.5% Yield Mark,0,,,
+23258,NOK,Nokia,Bernstein Upgrades Nokia to Market Perform,1,,positive,1.0
+82458,TXN,Texas Instruments,Is Texas Instrument (NASDAQ:TXN) a Good Stock for Long-Term Investors?,1,,neutral,0.0
+16391,MRK,Merck,Merck Pleased with FDA Advisory Committee Recommendation for Approval of Vorapaxar,1,,positive,0.0
+90419,AMD,AMD,"Advanced Micro Devices Inc. Q3 Profit Increases, beats estimates",1,,positive,0.0
+61996,TSLA,Tesla,Tesla's used cars prove popular in China with impressive value retention' -Electrek,1,,positive,0.0
+781,AEO,American Eagle Outfitters,Taking Advantage of American Eagle’s Mishap of a Quarter (AEO),1,,neutral,0.0
+16064,SIRI,Sirius XM,"Sirius XM is Facing a Perception Problem... Though That's Enough (AAPL, SIRI, P)",1,,negative,0.0
+50380,PBR,Petrobras,"Petroleo Brasileiro S.A.- Petrobras (PBR) Ex-Dividend Date Scheduled for August 14, 2018",1,,neutral,0.0
+67436,TSLA,Tesla,Tesla And Panasonic Are No Longer Producing Solar Cells Together,1,,neutral,0.0
+8929,SIRI,Sirius XM,UPDATE: Piper Jaffray Initiates Sirius XM Radio with Overweight on Strength of Business Model,1,,neutral,0.0
+50,VMW,VMware,VMWare (VMW) Posts Q3 EPS of 9 cents,1,,neutral,0.0
+2045,ADBE,Adobe,Adobe Targets $1-1.01B For First Quarter 2011 (ADBE),1,,neutral,0.0
+17006,TSN,Tyson Foods,"Tyson Foods, Inc. Sees FY2014 EPS At Least $2.78",1,,neutral,0.0
+38188,BIIB,Biogen,"The Zacks Analyst Blog Highlights: Johnson & Johnson, Biogen, Celgene and Bristol-Myers Squibb",0,,,
+50683,VMW,VMware,"VMware, Inc. 2019 Q2 - Results - Earnings Call Slides",1,,neutral,0.0
+66184,EBAY,eBay,eBay shares are trading lower after the company issued Q1 sales guidance under analyst estimates.,1,,negative,0.0
+36016,CRM,Salesforce,Baron Funds Comments on salesforce.com Inc.,1,,neutral,0.0
+9780,SIRI,Sirius XM,Analysts Got It Right on SiriusXM,1,,neutral,0.0
+961,DPZ,Domino's Pizza,Goldman Sachs Upgrades Price Target On Domino's,1,,positive,0.0
+78124,WFC,Wells Fargo,Wells Fargo will announce new plans for full employee return in the new year -statement,1,,positive,0.0
+30004,DISH,Dish Network,Comcast Or DISH: Which Can Handle Cord Cutting Better?,1,,neutral,0.0
+31905,EA,Electronic Arts,"Electronic Arts beats by $0.08, beats on revenue",1,,positive,1.0
+68,DISH,Dish Network,"Follow ""sell on news"" strategy for Dish Network (DISH)",1,,neutral,0.0
+4867,GRPN,Groupon,Groupon Will Begin IPO Road Show Next Week -All Things Digital,1,,neutral,0.0
+40419,MYL,Mylan,Appaloosa Lowers Stake In Mylan,1,,neutral,0.0
+72065,AMD,AMD,AMD Q2 Profit Tops Estimates; Revenue Up 26% - Quick Facts,1,,positive,0.0
+70715,CAT,Caterpillar,Stock Alert: Caterpillar Gains Nearly 5%,1,,positive,1.0
+66861,MDT,Medtronic,"Medtronic Shares Quiet; Hearing Evercore Saying Recall News Is 'Old,' Suggests Buying The Dip",1,,neutral,0.0
+58423,PCG,PG&E,PG&E Issues Press Release Confirming $105M Housing Assistance Fund For Northern California Wildfire Survivors Approved By Bankruptcy Court,1,,negative,0.0
+68590,GILD,Gilead Sciences,Gilead shares are trading higher as the global coronavirus outbreak continues. The company's drug remdesivir is being evaluated as a potential coronavirus treatment candidate.,1,,positive,1.0
+31180,ADBE,Adobe,"Commit To Purchase Adobe Systems At $67.50, Earn 6.2% Using Options",1,,positive,1.0
+27650,TJX,TJX Companies,RBC Capital Initiates Coverage on TJX Companies at Outperform,1,,positive,0.0
+5677,TXN,Texas Instruments,Texas Instruments Lowers Q4 EPS Guidance to $0.21–0.25 from $0.28 –0.36,1,,negative,1.0
+91,MRK,Merck,Merck Sends Letter To NYT Editor About Arbiter Story,1,,neutral,0.0
+61544,OXY,Occidental Petroleum,Ex-Div Reminder for Occidental Petroleum (OXY),1,,neutral,0.0
+57152,FSLR,First Solar,First Solar shares are trading higher after Goldman Sachs added the stock to its Conviction Buy list and raised the price target from $64 to $75.,1,,positive,1.0
+79146,ADBE,Adobe,"The Zacks Analyst Blog Highlights: Adobe Inc., Altria Group, Inc., and Marriott International, Inc",0,,,
+73957,GME,GameStop,EXPLAINER-Why regulators may scrutinize GameStop's Reddit-driven retail stock surge,1,,neutral,0.0
+37241,BABA,Alibaba,2 BIG Alibaba Group Holding Ltd (BABA) Stock Catalysts to Watch Out For,1,,neutral,0.0
+12783,CAT,Caterpillar,"Tigress Financial Initiates Coverage on Caterpillar, Inc. at Underperform",1,,neutral,0.0
+81686,SBUX,Starbucks,Starbucks Q3 22 Earnings Conference Call At 5:00 PM ET,1,,neutral,0.0
+58079,INTC,Intel,Micron expects $100M from Intel deal close,1,,neutral,0.0
+30347,TXN,Texas Instruments,"Drexel Hamilton Initiates Coverage on Texas Instruments at Buy, Announces $64.00 PT",1,,neutral,0.0
+12292,BIIB,Biogen,Elan Agrees to Restructure Tysabri Collaboration with Biogen Idec,1,,neutral,0.0
+25102,BABA,Alibaba,Option Alert: Alibaba Jul $80 Call; 2737 Contracts @Ask @$1.53; Now $80.36,1,,neutral,1.0
+68721,KR,Kroger,Kroger Family of Companies Announces Hero Bonus for All Hourly Frontline Associates,1,,positive,0.0
+7727,VMW,VMware,"Deutsche Bank Maintains VMware at Buy, Lowers PT from $145 to $140",1,,negative,1.0
+15960,MS,Morgan Stanley,"Deutsche Bank Downgrading Citi, Morgan Stanley Shares in Post-Market Session, Cites 'Macro Concerns, Recent Runs in Stocks'",1,,neutral,0.0
+88674,CAT,Caterpillar,Why Caterpillar Stock Is Jumping Today,1,,neutral,0.0
+8550,KO,Coca-Cola,"Stocks Donald Yacktman and Warren Buffett Both Own: KO, WFC, AXP",0,,,
+28214,MRK,Merck,"Merck Reports Samsung Bioepis Receives Approval of RENFLEXIS, a Biosimilar of Remicade, in Korea",1,,neutral,0.0
+61803,ORCL,Oracle,"UPDATE: Barclays Maintains Market Perform On Oracle, Lowers Target To $57 As Firm's Revenue Estimates Move Lower Due To 'increased management conservatism triggered by:'",1,,negative,1.0
+2399,PEP,PepsiCo,Pepsi Reports Q4 EPS of $1.05 vs. $1.04,1,,negative,1.0
+90,MRK,Merck,Merck (MRK) Drugs Under Scanner Of Cholesterol Study,1,,neutral,0.0
+47604,EBAY,eBay,"Earnings Reaction History: eBay Inc., 63.6% Follow-Through Indicator, 7.3% Sensitive",1,,neutral,0.0
+14365,WFC,Wells Fargo,"UPDATE: Wells Fargo 2Q Charge-Offs $1.2B, Allowance for Credit Losses $16.6B, Provision for Credit Losses $652M, Net $5.5B",1,,negative,0.0
+9579,NTAP,NetApp,UPDATE: Piper Jaffray Increases PT on NetApp from $35 to $40,1,,positive,1.0
+69298,NOK,Nokia,Nokia Stock in Play on Reported Takeover Attempt,1,,positive,0.0
+27310,VMW,VMware,"Sterne Agee Downgrades VMware to Neutral, Lowers PT to $75.00",1,,neutral,0.0
+11006,MS,Morgan Stanley,"Morgan Stanley Names Eichorn, Petitgas as Co Heads of Investment Banking Segment",1,,neutral,0.0
+202,NTAP,NetApp,NTAP’s Q4 Results To Be Ahead Of Expectations,1,,positive,0.0
+5345,BSX,Boston Scientific,Boston Scientific's WATCHMAN Device Implanted in First Patients in Latin America,1,,neutral,0.0
+28188,VMW,VMware,VMware Shares Recent Spike Below $60 Finds Support Well Above Major Support at $58.80,1,,positive,1.0
+7779,TXN,Texas Instruments,Texas Instruments’ Estimates Boosted at BMO Capital & UBS (TXN),1,,positive,0.0
+83607,CRM,Salesforce,"Salesforce.com Inc Q3 Profit Decreases, but beats estimates",1,,negative,0.0
+76930,BABA,Alibaba,Why Alibaba Stock Slipped 11% in September,1,,negative,0.0
+1826,EBAY,eBay,Put seller bets eBay price will hold,1,,positive,0.0
+790,OXY,Occidental Petroleum,Upside Sold on OXY,1,,neutral,0.0
+3080,PEP,PepsiCo,"PepsiCo’s Q1 Profit Falls, but Beats View (PEP)",1,,negative,0.0
+12035,TXN,Texas Instruments,"Maxim Group Maintains Underperform on Texas Instruments Incorporated, Raises PT to $25.00",1,,positive,1.0
+15264,MRK,Merck,UPDATE: Merck Announces Global Initiative to Sharpen Commercial and R&D Focus; Cutting 8500 Jobs; Affirms FY Target,1,,positive,0.0
+51255,PBR,Petrobras,"Petrobras aims to boost production in 2019, cut debt by $10B",1,,positive,0.0
+82719,TSLA,Tesla,"Consumer Sector Update for 10/03/2022: APRN,LUCY,ABB,TSLA",1,,neutral,0.0
+77026,GME,GameStop,Why GameStop Is Jumping Higher Today,1,,neutral,0.0
+52870,DISH,Dish Network,13F From Omega Shows Cut Stake In DISH Network From ~1.04M Shares To ~741K Shares,1,,negative,0.0
+6016,ORCL,Oracle,BMO Capital Markets Downgrades Oracle to Market Perform,1,,negative,0.0
+76094,DIS,Walt Disney,Hollywood agency slams Disney in heated dispute over Johansson's 'Black Widow',1,,negative,0.0
+77500,WFC,Wells Fargo,December 31st Options Now Available For Wells Fargo (WFC),0,,,
+71299,AEO,American Eagle Outfitters,American Eagle Outfitters shares are trading higher despite the company reporting worse-than-expected Q1 EPS and sales results.,1,,positive,1.0
+25465,MYL,Mylan,"Mylan-linked foundation a ""fly in the ointment"" for Teva in its bid for the company",1,,neutral,0.0
+3883,VMW,VMware,Bank of America Merrill Lynch Maintains Buy on VMware,1,,neutral,0.0
+59461,ADBE,Adobe,Is Adobe a Buy?,1,,neutral,0.0
+88566,WDC,Western Digital,WDC September 8th Options Begin Trading,0,,,
+23078,DISH,Dish Network,Dish Network reaches deal to carry Outside Television,1,,neutral,0.0
+3333,GME,GameStop,Gamestop Q1 Digital Sales +53%,1,,positive,0.0
+69769,BIDU,Baidu,BIDU or SHOP: Which Is the Better Value Stock Right Now?,1,,neutral,0.0
+2324,BSX,Boston Scientific,Piper Jaffray Previews Boston Scientific's Q4 10 Earnings (BSX),1,,neutral,0.0
+15044,GRPN,Groupon,"Groupon's Stock Revival: Deserved, Or Dumb?",1,,neutral,0.0
+345,MRK,Merck,"Large Hacking Instance Detected (MRK, CAH)",1,,negative,0.0
+25315,QCOM,Qualcomm,"Qualcomm Expected to Conduct Strategic Review, Including Potential of Breakup, According to Sources -Wall Street Journal",1,,neutral,0.0
+65428,MRK,Merck,Merck & Co Option Alert: Jun 19 $92.5 Calls Sweep (49) above Ask!: 4764 @ $4.107 vs 5293 OI; Earnings 1/31 Before Open [est] Ref=$91.46,0,,,
+53978,WDC,Western Digital,Reasons Why You Don't Want To Buy Western Digital,1,,neutral,0.0
+14805,KSS,Kohl's,UPDATE: Kohl's Q2 Net Profit Drops 4%,1,,negative,0.0
+77675,EA,Electronic Arts,Electronic Arts: Sales Outpace Heavy Re-Investment Policy,1,,neutral,0.0
+3351,PCG,PG&E,"Jefferies Cuts its Rating, Target, and Estimates for PG&E (PCG)",1,,negative,0.0
+1696,KSS,Kohl's,Goldman Sachs Upgrades Kohls,1,,positive,0.0
+1000,FCX,Freeport-McMoRan,Results Send Freeport-McMoRan Shares Up (FCX),1,,positive,1.0
+5471,MDT,Medtronic,JP Morgan Maintains Neutral Rating on Medtronic,1,,neutral,0.0
+80278,OXY,Occidental Petroleum,Occidental Petroleum Corp. Q1 Earnings Summary,1,,neutral,0.0
+21059,ORCL,Oracle,"Oracle Names Jill Puleri As SVP, General Manager Oracle Retail",1,,neutral,0.0
+47549,CMG,Chipotle Mexican Grill,Chipotle Shares Up 9.9% After Hours Following Mixed Q1 Results,1,,positive,1.0
+43015,NVDA,Nvidia,"Loup Venture's Austin Bohlig Tells Benzinga While Nvidia Has Slight Advantange In GPU space, 'AMD has made great progress...much more competitive today'",1,,positive,0.0
+19296,TJX,TJX Companies,Why Investors Should Buy and Hold TJX for the Long Run,1,,neutral,0.0
+25474,BSX,Boston Scientific,"Boston Scientific Sees Q3 Adj. EPS $0.21-$0.23 vs $0.23 Est., Sales $1.79B-$1.84B vs $1.84B Est.; Narrows FY15 Sales Guidance from $7.225B-$7.375B to $7.275B-$7.375B vs $7.34B Est.",1,,neutral,0.0
+55557,QCOM,Qualcomm,Here's How Qualcomm Makes Its Money,1,,neutral,0.0
+90673,TJX,TJX Companies,Countdown to TJX (TJX) Q3 Earnings: Wall Street Forecasts for Key Metrics,1,,neutral,0.0
+5201,ADBE,Adobe,Adobe Reaffirms Q4 FY2011 Revenue Target; Restructures to Align Business Around Digital Marketing,1,,neutral,0.0
+64861,GME,GameStop,GameStop Corp. (GME) CEO George Sherman on Q3 2019 Results - Earnings Call Transcript,1,,neutral,0.0
+88908,BABA,Alibaba,Alibaba Stock Earnings: Has Wall Street Finally Flipped?,1,,neutral,0.0
+14765,MU,Micron Technology,From Micron Summer Analyst Conference: Exec Highlighting Co. Has No Plans to Raise Capital,1,,negative,0.0
+38130,GILD,Gilead Sciences,Traders Circulating Stat News Report Posted 5 Hrs Ago Suggesting Safety Concerns In Gilead's Hepatitis Drugs,1,,negative,0.0
+83407,NVDA,Nvidia,Nvidia is under the microscope ahead of earnings; Here’s what to expect,1,,negative,0.0
+10456,GME,GameStop,iPhone 5: Sink or Swim Time for GameStop,1,,neutral,0.0
+1021,BSX,Boston Scientific,Piper Jaffray Reiterates Neutral Rating on Boston Scientific (BSX),1,,neutral,0.0
+6510,FSLR,First Solar,First Solar Says Timeframe for Initial Loan Funding Extended to Feb 24; Sees Sufficient Capital if ti Has to Buy Back AVSR,1,,neutral,0.0
+146,TXN,Texas Instruments,Texas Instruments Future Looks Bright,1,,positive,0.0
+42584,NVDA,Nvidia,Nvidia Option Alert: Sep 29 $172.5 Puts at the Bid: 600 @ $2.0 vs 48 OI; Ref=$179.32,0,,,

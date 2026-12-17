@@ -1,0 +1,4 @@
+model,accuracy,accuracy_95ci,macro_f1,macro_f1_95ci,kappa,seconds_per_headline,hardware
+Qwen2.5-7B (teacher),0.731,"(0.681, 0.785)",0.725,"(0.672, 0.778)",0.58,0.3528,T4 GPU
+Student (TF-IDF + logistic regression),0.681,"(0.627, 0.735)",0.662,"(0.6, 0.72)",0.489,3.0344941827474296e-05,CPU
+FinBERT (off the shelf),0.753,"(0.699, 0.803)",0.737,"(0.678, 0.791)",0.578,0.00305,T4 GPU

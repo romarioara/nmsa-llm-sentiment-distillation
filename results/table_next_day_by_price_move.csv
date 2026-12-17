@@ -1,0 +1,7 @@
+headlines,window,model,stock_days,bp_per_unit_score,t_stat
+all,next day,Student,45383,8.8,5.61
+all,next day,FinBERT,45383,12.5,7.19
+news (price_move = 0),next day,Student,42054,8.4,5.01
+news (price_move = 0),next day,FinBERT,42054,12.1,6.58
+price move (price_move = 1),next day,Student,8181,32.6,8.7
+price move (price_move = 1),next day,FinBERT,8181,39.1,9.71

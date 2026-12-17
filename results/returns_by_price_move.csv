@@ -1,0 +1,13 @@
+headlines,window,model,stock_days,bp_per_unit_score,t_stat,p_value
+news (price_move = 0),same day,Student,42058,41.5,22.39,0.0
+news (price_move = 0),same day,FinBERT,42058,52.0,25.23,0.0
+news (price_move = 0),next day,Student,42054,8.4,5.01,0.0
+news (price_move = 0),next day,FinBERT,42054,12.1,6.58,0.0
+news (price_move = 0),day after next,Student,42051,-1.6,-0.99,0.322
+news (price_move = 0),day after next,FinBERT,42051,-1.1,-0.59,0.5558
+price move (price_move = 1),same day,Student,8182,156.8,34.7,0.0
+price move (price_move = 1),same day,FinBERT,8182,191.2,39.68,0.0
+price move (price_move = 1),next day,Student,8181,32.6,8.7,0.0
+price move (price_move = 1),next day,FinBERT,8181,39.1,9.71,0.0
+price move (price_move = 1),day after next,Student,8181,2.2,0.71,0.4748
+price move (price_move = 1),day after next,FinBERT,8181,0.8,0.25,0.8012

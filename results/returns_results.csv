@@ -1,0 +1,19 @@
+sample,window,model,stock_days,bp_per_unit_score,t_stat,p_value
+"A: 4,300 headlines",same day,Qwen (teacher),3918,94.0,14.29,0.0
+"A: 4,300 headlines",same day,Student,3918,73.7,10.09,0.0
+"A: 4,300 headlines",same day,FinBERT,3918,84.9,11.24,0.0
+"A: 4,300 headlines",next day,Qwen (teacher),3918,21.0,3.94,0.0001
+"A: 4,300 headlines",next day,Student,3918,8.3,1.4,0.162
+"A: 4,300 headlines",next day,FinBERT,3918,29.9,4.57,0.0
+"A: 4,300 headlines",day after next,Qwen (teacher),3917,-2.1,-0.46,0.6427
+"A: 4,300 headlines",day after next,Student,3917,-2.1,-0.41,0.6832
+"A: 4,300 headlines",day after next,FinBERT,3917,-5.3,-1.02,0.3077
+A: 279 hand-labeled,same day,Hand labels,269,86.9,2.86,0.0043
+A: 279 hand-labeled,next day,Hand labels,269,36.5,1.49,0.1369
+A: 279 hand-labeled,day after next,Hand labels,268,12.0,0.68,0.4962
+B: all headlines,same day,Student,45387,54.9,30.45,0.0
+B: all headlines,same day,FinBERT,45387,71.5,35.32,0.0
+B: all headlines,next day,Student,45383,8.8,5.61,0.0
+B: all headlines,next day,FinBERT,45383,12.5,7.19,0.0
+B: all headlines,day after next,Student,45380,-1.6,-1.04,0.2975
+B: all headlines,day after next,FinBERT,45380,-1.4,-0.78,0.4359
